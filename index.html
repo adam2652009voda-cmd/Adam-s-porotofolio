@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بروتوفوليو احترافي لمطور الويب - تصميم وتطوير مواقع ويب حديثة">
+    <meta name="keywords" content="مطور ويب, بروتوفوليو, تصميم مواقع, تطوير ويب">
+    <title>بروتوفوليو مطور الويب | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text">&lt;Dev/&gt;</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">من أنا</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav.skills">المهارات</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav.projects">المشاريع</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">اتصل بي</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                        <span class="lang-text">EN</span>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting" data-i18n="hero.greeting">مرحباً، أنا</span>
+                        <span class="name" data-i18n="hero.name">أنا آدم – مطور ويب</span>
+                        <span class="title" data-i18n="hero.title">أصمم وأطور مواقع ويب احترافية</span>
+                    </h1>
+                    <p class="hero-description" data-i18n="hero.description">
+                        متخصص في تطوير واجهات المستخدم الحديثة وتجارب تفاعلية باستخدام أحدث التقنيات
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" data-i18n="hero.viewWork">شاهد أعمالي</a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="hero.contact">تواصل معي</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">'مطور الويب'</span>,
+  <span class="code-property">skills</span>: [<span class="code-string">'React'</span>, <span class="code-string">'Vue'</span>, <span class="code-string">'Node.js'</span>],
+  <span class="code-property">passion</span>: <span class="code-string">'بناء تجارب رائعة'</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span data-i18n="hero.scroll">انتقل للأسفل</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="about.title">من أنا</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">تعرف على المزيد عني</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="remove-photos-white-background2.jpg" alt="صورة المطور">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 data-i18n="about.heading">مطور ويب متحمس</h3>
+                    <p data-i18n="about.para1">
+                        أنا اسمي <span class="highlight-name">ادم عبدالله السبيعي</span>. أنا مطور ويب متخصص في إنشاء مواقع ويب حديثة وسريعة وسهلة الاستخدام. 
+                        لدي خبرة واسعة في تطوير واجهات المستخدم باستخدام React و Vue.js، 
+                        بالإضافة إلى تطوير واجهات برمجة المواقع باستخدام Node.js.
+                    </p>
+                    <p data-i18n="about.para2">
+                        أؤمن بأن التصميم الجيد والكود النظيف هما أساس أي مشروع ناجح. 
+                        أعمل دائماً على تحسين مهاراتي وتعلم التقنيات الجديدة لضمان تقديم أفضل الحلول لعملائي.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label" data-i18n="about.stats.projects">مشروع مكتمل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1+</span>
+                            <span class="stat-label" data-i18n="about.stats.experience">سنوات خبرة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label" data-i18n="about.stats.clients">عميل سعيد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="skills.title">المهارات</h2>
+                <p class="section-subtitle" data-i18n="skills.subtitle">التقنيات والأدوات التي أستخدمها</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-i18n="skills.design.title">التصميم والمحتوى</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.design.logo">تصميم لوجو</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.design.motion">إنشاء أوتو ميشن</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.design.content">كتابة محتوى</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.design.graphic">تصميم جرافيك</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="82"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="projects.title">المشاريع</h2>
+                <p class="section-subtitle" data-i18n="projects.subtitle">بعض من أعمالي الأخيرة</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card project-card-gallery">
+                    <div class="project-gallery">
+                        <a href="E (1).png" target="_blank" class="project-image-link">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <span class="project-link">عرض الصورة</span>
+                                </div>
+                                <img src="E (1).png" alt="موقع الصفوة فارما - الصورة 1" class="project-logo">
+                            </div>
+                        </a>
+                        <a href="E (2).png" target="_blank" class="project-image-link">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <span class="project-link">عرض الصورة</span>
+                                </div>
+                                <img src="E (2).png" alt="موقع الصفوة فارما - الصورة 2" class="project-logo">
+                            </div>
+                        </a>
+                        <a href="E (3).png" target="_blank" class="project-image-link">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <span class="project-link">عرض الصورة</span>
+                                </div>
+                                <img src="E (3).png" alt="موقع الصفوة فارما - الصورة 3" class="project-logo">
+                            </div>
+                        </a>
+                    <div class="project-info">
+                        <h3>موقع الصفوة فارما</h3>
+                        <p>موقع ويب احترافي لشركة الصفوة فارما مع تصميم حديث وواجهة مستخدم سهلة الاستخدام. يتضمن الصفحة الرئيسية، صفحة المنتجات، صفحة الخدمات، صفحة من نحن، وصفحة التواصل.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">اتصل بي</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">دعنا نعمل معاً على مشروعك القادم</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.info.title">معلومات التواصل</h3>
+                    <p data-i18n="contact.info.description">أنا متاح دائماً لمناقشة مشاريع جديدة أو فرص عمل. لا تتردد في التواصل معي!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <a href="mailto:adam2652009voda@gmail.com" class="contact-link">adam2652009voda@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>01002157715</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span data-i18n="contact.location">القاهرة، مصر</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://wa.me/01002157715" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://t.me/adamelseb3y" target="_blank" class="social-link" aria-label="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adam2652009voda@gmail.com" target="_blank" class="social-link" aria-label="Gmail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-i18n="contact.form.name">الاسم</label>
+                        <input type="text" id="name" name="name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="الاسم" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="contact.form.email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" data-i18n="contact.form.subject">الموضوع</label>
+                        <input type="text" id="subject" name="subject" data-i18n-placeholder="contact.form.subjectPlaceholder" placeholder="الموضوع" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="contact.form.message">الرسالة</label>
+                        <textarea id="message" name="message" rows="5" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="الرسالة" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="contact.form.submit">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p><span data-i18n="footer.copyright">جميع الحقوق محفوظة</span> Adam abdalla elsebiey 2026 ❤️</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+

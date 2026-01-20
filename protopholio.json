@@ -1,0 +1,82 @@
+{
+  "project_name": "Professional Business Website",
+  "objective": "Create a modern, fast, and professional website that builds trust and converts visitors into clients.",
+  "target_audience": "Clients, companies, and individuals looking for professional services",
+  "language": "Arabic",
+  "direction": "RTL",
+  "tone": "Professional, clear, confident",
+  "design_style": {
+    "layout": "Clean and minimal",
+    "color_palette": ["#0F172A", "#2563EB", "#F8FAFC"],
+    "typography": "Modern Arabic-friendly fonts",
+    "ui_style": "Modern UI with smooth animations"
+  },
+  "pages": [
+    {
+      "name": "Home",
+      "sections": [
+        "Hero Section with headline and call to action",
+        "Services overview",
+        "Why choose us",
+        "Testimonials",
+        "Call to action"
+      ]
+    },
+    {
+      "name": "About",
+      "sections": [
+        "Company story",
+        "Mission and vision",
+        "Core values"
+      ]
+    },
+    {
+      "name": "Services",
+      "sections": [
+        "Detailed service cards",
+        "Benefits of each service"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "sections": [
+        "Projects gallery",
+        "Project details modal"
+      ]
+    },
+    {
+      "name": "Contact",
+      "sections": [
+        "Contact form",
+        "Email and phone",
+        "Social media links"
+      ]
+    }
+  ],
+  "features": [
+    "Responsive design (mobile-first)",
+    "Fast loading performance",
+    "SEO optimized structure",
+    "Accessible UI",
+    "Smooth animations"
+  ],
+  "tech_stack": {
+    "frontend": ["HTML5", "CSS3", "JavaScript"],
+    "framework": "React or Next.js",
+    "styling": "Tailwind CSS",
+    "animations": "Framer Motion"
+  },
+  "seo": {
+    "meta_titles": true,
+    "meta_descriptions": true,
+    "semantic_html": true,
+    "performance_optimized": true
+  },
+  "deliverables": [
+    "Clean and readable code",
+    "Reusable components",
+    "Professional UI/UX",
+    "Production-ready website"
+  ],
+  "instructions_for_ai": "Generate a complete professional website based on this specification. Prioritize clean code, modern UI, and best practices."
+}
